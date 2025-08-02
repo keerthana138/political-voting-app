@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Political Party Voting</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Vote for Your Political Party</h1>
+    <h2>Select One:</h2>
+
+    <div class="options" id="options">
+      <label><input type="radio" name="party" value="Congress" /> Congress</label><br>
+      <label><input type="radio" name="party" value="BJP" /> BJP</label><br>
+      <label><input type="radio" name="party" value="JDS" /> JDS</label><br>
+    </div>
+
+    <button onclick="submitVote()">Submit Vote</button>
+    <button onclick="downloadResults()">Download Results</button>
+
+    <div id="results" class="results-section"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
